@@ -9,7 +9,7 @@ def home():
 @app.route("/health")
 def health():
   return jsonify({
-    "status": "unhealthy"
+    "status": "healthy"
   }),200
 @app.route("/version")
 def version():
